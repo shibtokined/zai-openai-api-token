@@ -20,8 +20,8 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/zai-openai-api.git
-cd zai-openai-api
+git clone https://github.com/shibtokined/zai-openai-api-token.git
+cd zai-openai-api-token
 
 # 安装 Python 依赖
 pip install playwright
