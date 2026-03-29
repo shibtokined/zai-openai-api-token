@@ -1,0 +1,5 @@
+# 示例 Cookie 文件
+# 请替换为你自己的 z.ai Cookie
+# 格式: name=value; name2=value2
+
+_ga=xxx; token=eyJhbGci...; session_id=yyy

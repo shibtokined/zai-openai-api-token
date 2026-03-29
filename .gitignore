@@ -1,0 +1,8 @@
+cookie.txt
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+*.log
+nohup.out
